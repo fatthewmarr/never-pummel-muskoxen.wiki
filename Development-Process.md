@@ -26,7 +26,9 @@ The `checkout` command is used with the `-b` flag in order to create a new branc
 git add filename
 git commit -m "Descriptive commit message"
 ```
-After the teammate adds files into their feature branch, they use the `add` command to add the file into the index, and the `commit` command to stage the contents of the index. Commit messages should always be descriptive of the commit's contents.
+After the teammate adds files into their feature branch, they use the `add` command to add the file into the index, and the `commit` command to stage the contents of the index. Commit messages should always be useful and descriptive of the commit's contents.
+
+![](https://i.imgur.com/fdjpjQl.png)
 
 ```
 git push origin featurename
