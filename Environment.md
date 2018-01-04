@@ -6,7 +6,7 @@
 * Oracle 12g Database (for local testing)
 
 ### Angular Webapp
-* Angular 5
+* Angular (4 or 5, has not been tested under Angular 2)
 * Angular CLI
 * npm
 
